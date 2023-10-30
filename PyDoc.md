@@ -12,3 +12,8 @@ Gdy moduł pydoc jest zarejestrowany jako aplikacja w systemie opercyjnym:
 * `pydoc -w 4TP`
 * `pydoc -w pydoc -w MojModul/4TP`
 
+Gdy moduł nie jest rozpoznawalny jako aplikacja dostępna w systemie:
+* `python3 -m pydoc -w 4TP`
+* `python3 -m pydoc -w MojModul/4TP`
+
+## Wynik
